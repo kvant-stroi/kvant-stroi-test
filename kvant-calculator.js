@@ -21,7 +21,7 @@ function calculate(showErrors = false) {
   }
   const result = estimate(n, property, repair);
   total.textContent = result.toLocaleString('ru-RU') + ' ₽';
-  note.textContent = 'Ориентировочная стоимость работ без материалов. Точная стоимость — после составления сметы.';
+  note.textContent = 'Точная стоимость — после составления сметы.';
 }
 area.addEventListener('input', () => { form.elements.area.value = area.value; if (calculated) calculate(); });
 document.querySelectorAll('[data-group]').forEach(group => group.addEventListener('click', e => {
